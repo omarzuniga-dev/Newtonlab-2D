@@ -1,0 +1,37 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="NewtonLab-2D"
+run/main_scene="uid://b37xmhtjwe6s2"
+config/features=PackedStringArray("4.7", "Mobile")
+config/icon="res://icon.svg"
+
+[audio]
+
+general/default_playback_type.web=0
+driver/mix_rate.web=44100
+
+[display]
+
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+mouse_cursor/custom_image="uid://c6mt20hvolb8g"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+2d/default_gravity=981.0
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="gl_compatibility"
